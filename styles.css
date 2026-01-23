@@ -102,11 +102,11 @@ form label {
 
 form input {
   display: block;
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   margin-top: 3px;
   border: 1px solid #E5E7EB;
   border-radius: 4px;
-  padding: 4px;
+  padding: 8px;
 }
 
 form input:focus {
