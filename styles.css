@@ -1,3 +1,149 @@
-h1 {
-  color: red;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', 'Courier New', Courier, monospace;
+}
+
+.root {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+.logo-section {
+  width: 40%;
+  background-image: url("casey-horner-RmoWqDCqN2E-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  margin-top: 200px;
+  padding: 24px 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+}
+
+.logo p {
+  font-family: "Short Stack", 'Courier New', Courier, monospace;
+  color: white;
+  font-size: 3rem;
+}
+
+.attribution {
+  text-align: center;
+  margin-bottom: 12px;
+  color: white;
+}
+
+.attribution a:link {
+  color: white;
+}
+
+.main-section {
+  width: 100%;
+  height: 100%;
+}
+
+.header {
+  background-color: rgb(243, 243, 243);
+  padding: 60px;
+  width: 100%;
+  height: 35%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 48px;
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+
+.body {
+  width: 100%;
+  height: 35%;
+  padding: 30px 60px;
+  box-shadow: 0px 1px 2px rgb(184, 184, 184);
+  position: relative;
+  z-index: 1;
+}
+
+.body h1 {
+  margin-bottom: 30px;
+}
+
+.footer {
+  background-color: rgb(243, 243, 243);
+  width: 100%;
+  height: 30%;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 64px;
+}
+
+form label {
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+form input {
+  display: block;
+  font-size: 1.25rem;
+  margin-top: 3px;
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+form input:focus {
+  outline: 1px solid blue;
+}
+
+form input:invalid {
+  outline: 1px solid red;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.footer {
+  padding: 30px 60px;
+}
+
+.footer button {
+  margin-bottom: 30px;
+  padding: 12px 48px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  background-color: rgb(31, 58, 85);
+  color: white;
+  cursor: pointer;
+  transition: background-color, color .2s;
+}
+
+.footer button:hover {
+  color: black;
+  background-color: lightblue;
+}
+
+.footer a {
+  color: rgb(31, 58, 85);
+  text-decoration: none;
+  font-weight: bold;
 }
